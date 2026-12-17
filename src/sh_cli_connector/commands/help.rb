@@ -149,6 +149,8 @@ module Foobara
           end
 
           def print_available_commands
+            return if command_registry.all_transformed_command_classes.empty?
+
             output.puts
             output.puts "Available commands:"
             output.puts
